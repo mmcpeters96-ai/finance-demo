@@ -1,0 +1,1608 @@
+{
+ "about": "Synthetic demo data from demo/generate.py. Every name, amount and date is made up.",
+ "assumptions": [
+  {
+   "key": "fed_tax_rate",
+   "value": 0.22,
+   "effective_from": "2020-01-01",
+   "reason": "Marginal federal bracket"
+  },
+  {
+   "key": "state_tax_rate",
+   "value": 0.05,
+   "effective_from": "2020-01-01",
+   "reason": "Flat state income tax"
+  },
+  {
+   "key": "retirement_rate",
+   "value": 0.04,
+   "effective_from": "2020-01-01",
+   "reason": "Planning return"
+  },
+  {
+   "key": "terminal_age",
+   "value": 95,
+   "effective_from": "2020-01-01",
+   "reason": "Planning horizon"
+  },
+  {
+   "key": "birthday",
+   "value": "1990-06-15",
+   "effective_from": "2020-01-01",
+   "reason": "Fictional owner"
+  },
+  {
+   "key": "unexplained_dollars",
+   "subject": "savings",
+   "value": 50,
+   "effective_from": "2020-01-01"
+  },
+  {
+   "key": "unexplained_pct",
+   "subject": "savings",
+   "value": 0.005,
+   "effective_from": "2020-01-01"
+  },
+  {
+   "key": "unexplained_dollars",
+   "subject": "market",
+   "value": 1000,
+   "effective_from": "2020-01-01"
+  },
+  {
+   "key": "unexplained_pct",
+   "subject": "market",
+   "value": 0.05,
+   "effective_from": "2020-01-01"
+  }
+ ],
+ "accounts": [
+  {
+   "name": "Alder Brokerage",
+   "institution": "Alder Securities",
+   "tax_treatment": "post",
+   "account_type": "brokerage",
+   "status": "active",
+   "holdings_complete": true,
+   "opened_on": "2021-02-01",
+   "closed_on": null
+  },
+  {
+   "name": "Birch Roth IRA",
+   "institution": "Birch Funds",
+   "tax_treatment": "post",
+   "account_type": "retirement",
+   "status": "active",
+   "holdings_complete": false,
+   "opened_on": "2021-01-15",
+   "closed_on": null
+  },
+  {
+   "name": "Cobalt 401(k)",
+   "institution": "Cobalt Retirement",
+   "tax_treatment": "pre",
+   "account_type": "retirement",
+   "status": "active",
+   "holdings_complete": false,
+   "opened_on": "2021-01-08",
+   "closed_on": null
+  },
+  {
+   "name": "Dune HSA",
+   "institution": "Dune Health Bank",
+   "tax_treatment": "pre",
+   "account_type": "hsa",
+   "status": "active",
+   "holdings_complete": false,
+   "opened_on": "2022-01-10",
+   "closed_on": null
+  },
+  {
+   "name": "Ember Savings",
+   "institution": "Ember Bank",
+   "tax_treatment": "post",
+   "account_type": "savings",
+   "status": "active",
+   "holdings_complete": false,
+   "opened_on": "2021-01-04",
+   "closed_on": null
+  },
+  {
+   "name": "Fjord Crypto",
+   "institution": "Fjord Exchange",
+   "tax_treatment": "post",
+   "account_type": "crypto",
+   "status": "active",
+   "holdings_complete": false,
+   "opened_on": "2021-06-01",
+   "closed_on": null
+  },
+  {
+   "name": "Granite Index Fund",
+   "institution": "Granite Investments",
+   "tax_treatment": "post",
+   "account_type": "brokerage",
+   "status": "closed",
+   "holdings_complete": false,
+   "opened_on": "2021-03-01",
+   "closed_on": "2024-03-22"
+  },
+  {
+   "name": "Home",
+   "institution": null,
+   "tax_treatment": "post",
+   "account_type": "real estate",
+   "status": "active",
+   "holdings_complete": false,
+   "opened_on": "2022-08-12",
+   "closed_on": null
+  }
+ ],
+ "liabilities": [
+  {
+   "name": "Home Loan",
+   "lender": "Juniper Home Lending",
+   "liability_type": "mortgage",
+   "rate": 0.06125,
+   "rate_from": "2022-08-01"
+  },
+  {
+   "name": "Car Loan",
+   "lender": "Kestrel Credit Union",
+   "liability_type": "auto loan",
+   "rate": 0.0425,
+   "rate_from": "2023-05-01"
+  }
+ ],
+ "history": [
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-02-28",
+   "irr_month": "2021-02",
+   "amount": -5750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-03-31",
+   "irr_month": "2021-03",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-04-30",
+   "irr_month": "2021-04",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-05-31",
+   "irr_month": "2021-05",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-06-30",
+   "irr_month": "2021-06",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-07-31",
+   "irr_month": "2021-07",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-08-31",
+   "irr_month": "2021-08",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-09-30",
+   "irr_month": "2021-09",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-10-31",
+   "irr_month": "2021-10",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-11-30",
+   "irr_month": "2021-11",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2021-12-31",
+   "irr_month": "2021-12",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-01-31",
+   "irr_month": "2022-01",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-02-28",
+   "irr_month": "2022-02",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-03-31",
+   "irr_month": "2022-03",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-04-30",
+   "irr_month": "2022-04",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-05-31",
+   "irr_month": "2022-05",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-06-30",
+   "irr_month": "2022-06",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-07-31",
+   "irr_month": "2022-07",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-08-31",
+   "irr_month": "2022-08",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-09-30",
+   "irr_month": "2022-09",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-10-31",
+   "irr_month": "2022-10",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-11-30",
+   "irr_month": "2022-11",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2022-12-31",
+   "irr_month": "2022-12",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-01-31",
+   "irr_month": "2023-01",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-02-28",
+   "irr_month": "2023-02",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-03-31",
+   "irr_month": "2023-03",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-04-30",
+   "irr_month": "2023-04",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-05-31",
+   "irr_month": "2023-05",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-06-30",
+   "irr_month": "2023-06",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-07-31",
+   "irr_month": "2023-07",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-08-31",
+   "irr_month": "2023-08",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-09-30",
+   "irr_month": "2023-09",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-10-31",
+   "irr_month": "2023-10",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-11-30",
+   "irr_month": "2023-11",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2023-12-31",
+   "irr_month": "2023-12",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-01-31",
+   "irr_month": "2024-01",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-02-29",
+   "irr_month": "2024-02",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-03-31",
+   "irr_month": "2024-03",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-04-30",
+   "irr_month": "2024-04",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-05-31",
+   "irr_month": "2024-05",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-06-30",
+   "irr_month": "2024-06",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-07-31",
+   "irr_month": "2024-07",
+   "amount": -750.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-08-31",
+   "irr_month": "2024-08",
+   "amount": -600.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-09-30",
+   "irr_month": "2024-09",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-10-31",
+   "irr_month": "2024-10",
+   "amount": -400.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-11-30",
+   "irr_month": "2024-11",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2024-12-31",
+   "irr_month": "2024-12",
+   "amount": -500.0
+  },
+  {
+   "account": "Alder Brokerage",
+   "date": "2025-01-05",
+   "irr_month": "2025-01",
+   "amount": -600.0
+  },
+  {
+   "account": "Birch Roth IRA",
+   "date": "2021-01-31",
+   "irr_month": "2021-01",
+   "amount": -12500.0
+  },
+  {
+   "account": "Birch Roth IRA",
+   "date": "2022-01-31",
+   "irr_month": "2022-01",
+   "amount": -6500.0
+  },
+  {
+   "account": "Birch Roth IRA",
+   "date": "2023-01-31",
+   "irr_month": "2023-01",
+   "amount": -7000.0
+  },
+  {
+   "account": "Birch Roth IRA",
+   "date": "2024-01-31",
+   "irr_month": "2024-01",
+   "amount": -7000.0
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-01-31",
+   "irr_month": "2021-01",
+   "amount": -1198.23
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-02-28",
+   "irr_month": "2021-02",
+   "amount": -1223.42
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-03-31",
+   "irr_month": "2021-03",
+   "amount": -1220.61
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-04-30",
+   "irr_month": "2021-04",
+   "amount": -1818.12
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-05-31",
+   "irr_month": "2021-05",
+   "amount": -1220.93
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-06-30",
+   "irr_month": "2021-06",
+   "amount": -1156.93
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-07-31",
+   "irr_month": "2021-07",
+   "amount": -1188.28
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-08-31",
+   "irr_month": "2021-08",
+   "amount": -1147.83
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-09-30",
+   "irr_month": "2021-09",
+   "amount": -1170.76
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-10-31",
+   "irr_month": "2021-10",
+   "amount": -1823.75
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-11-30",
+   "irr_month": "2021-11",
+   "amount": -1220.12
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2021-12-31",
+   "irr_month": "2021-12",
+   "amount": -1172.68
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-01-31",
+   "irr_month": "2022-01",
+   "amount": -1216.24
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-02-28",
+   "irr_month": "2022-02",
+   "amount": -1254.25
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-03-31",
+   "irr_month": "2022-03",
+   "amount": -1197.1
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-04-30",
+   "irr_month": "2022-04",
+   "amount": -1763.16
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-05-31",
+   "irr_month": "2022-05",
+   "amount": -1210.12
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-06-30",
+   "irr_month": "2022-06",
+   "amount": -1191.52
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-07-31",
+   "irr_month": "2022-07",
+   "amount": -1226.34
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-08-31",
+   "irr_month": "2022-08",
+   "amount": -1174.01
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-09-30",
+   "irr_month": "2022-09",
+   "amount": -1839.1
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-10-31",
+   "irr_month": "2022-10",
+   "amount": -1268.8
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-11-30",
+   "irr_month": "2022-11",
+   "amount": -1195.73
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2022-12-31",
+   "irr_month": "2022-12",
+   "amount": -1141.14
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-01-31",
+   "irr_month": "2023-01",
+   "amount": -1209.67
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-02-28",
+   "irr_month": "2023-02",
+   "amount": -1194.67
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-03-31",
+   "irr_month": "2023-03",
+   "amount": -1810.7
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-04-30",
+   "irr_month": "2023-04",
+   "amount": -1174.99
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-05-31",
+   "irr_month": "2023-05",
+   "amount": -1251.79
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-06-30",
+   "irr_month": "2023-06",
+   "amount": -1159.56
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-07-31",
+   "irr_month": "2023-07",
+   "amount": -1227.39
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-08-31",
+   "irr_month": "2023-08",
+   "amount": -1195.41
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-09-30",
+   "irr_month": "2023-09",
+   "amount": -1788.48
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-10-31",
+   "irr_month": "2023-10",
+   "amount": -1235.97
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-11-30",
+   "irr_month": "2023-11",
+   "amount": -1217.94
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2023-12-31",
+   "irr_month": "2023-12",
+   "amount": -1144.57
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-01-31",
+   "irr_month": "2024-01",
+   "amount": -1172.91
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-02-29",
+   "irr_month": "2024-02",
+   "amount": -1215.61
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-03-31",
+   "irr_month": "2024-03",
+   "amount": -1802.36
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-04-30",
+   "irr_month": "2024-04",
+   "amount": -1152.02
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-05-31",
+   "irr_month": "2024-05",
+   "amount": -1158.88
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-06-30",
+   "irr_month": "2024-06",
+   "amount": -1177.68
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-07-31",
+   "irr_month": "2024-07",
+   "amount": -1203.88
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-08-31",
+   "irr_month": "2024-08",
+   "amount": -1813.17
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-09-30",
+   "irr_month": "2024-09",
+   "amount": -1152.54
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-10-31",
+   "irr_month": "2024-10",
+   "amount": -1198.95
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-11-30",
+   "irr_month": "2024-11",
+   "amount": -1144.92
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2024-12-31",
+   "irr_month": "2024-12",
+   "amount": -1198.69
+  },
+  {
+   "account": "Cobalt 401(k)",
+   "date": "2025-01-05",
+   "irr_month": "2025-01",
+   "amount": -572.75
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-01-31",
+   "irr_month": "2022-01",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-02-28",
+   "irr_month": "2022-02",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-03-31",
+   "irr_month": "2022-03",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-04-30",
+   "irr_month": "2022-04",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-05-31",
+   "irr_month": "2022-05",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-06-30",
+   "irr_month": "2022-06",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-07-31",
+   "irr_month": "2022-07",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-08-31",
+   "irr_month": "2022-08",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-09-30",
+   "irr_month": "2022-09",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-10-31",
+   "irr_month": "2022-10",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-11-30",
+   "irr_month": "2022-11",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2022-12-31",
+   "irr_month": "2022-12",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-01-31",
+   "irr_month": "2023-01",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-02-28",
+   "irr_month": "2023-02",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-03-31",
+   "irr_month": "2023-03",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-04-30",
+   "irr_month": "2023-04",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-05-31",
+   "irr_month": "2023-05",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-06-30",
+   "irr_month": "2023-06",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-07-31",
+   "irr_month": "2023-07",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-08-31",
+   "irr_month": "2023-08",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-09-30",
+   "irr_month": "2023-09",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-10-31",
+   "irr_month": "2023-10",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-11-30",
+   "irr_month": "2023-11",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2023-12-31",
+   "irr_month": "2023-12",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-01-31",
+   "irr_month": "2024-01",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-02-29",
+   "irr_month": "2024-02",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-03-31",
+   "irr_month": "2024-03",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-04-30",
+   "irr_month": "2024-04",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-05-31",
+   "irr_month": "2024-05",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-06-30",
+   "irr_month": "2024-06",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-07-31",
+   "irr_month": "2024-07",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-08-31",
+   "irr_month": "2024-08",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-09-30",
+   "irr_month": "2024-09",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-10-31",
+   "irr_month": "2024-10",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-11-30",
+   "irr_month": "2024-11",
+   "amount": -300.0
+  },
+  {
+   "account": "Dune HSA",
+   "date": "2024-12-31",
+   "irr_month": "2024-12",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-01-31",
+   "irr_month": "2021-01",
+   "amount": -8300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-02-28",
+   "irr_month": "2021-02",
+   "amount": -500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-03-31",
+   "irr_month": "2021-03",
+   "amount": -200.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-04-30",
+   "irr_month": "2021-04",
+   "amount": 1900.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-06-30",
+   "irr_month": "2021-06",
+   "amount": -500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-07-31",
+   "irr_month": "2021-07",
+   "amount": 300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-08-31",
+   "irr_month": "2021-08",
+   "amount": 1200.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-09-30",
+   "irr_month": "2021-09",
+   "amount": 1200.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-10-31",
+   "irr_month": "2021-10",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2021-11-30",
+   "irr_month": "2021-11",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-01-31",
+   "irr_month": "2022-01",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-02-28",
+   "irr_month": "2022-02",
+   "amount": -200.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-03-31",
+   "irr_month": "2022-03",
+   "amount": 800.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-04-30",
+   "irr_month": "2022-04",
+   "amount": -500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-05-31",
+   "irr_month": "2022-05",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-06-30",
+   "irr_month": "2022-06",
+   "amount": -500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-07-31",
+   "irr_month": "2022-07",
+   "amount": -200.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-08-31",
+   "irr_month": "2022-08",
+   "amount": -500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-09-30",
+   "irr_month": "2022-09",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-10-31",
+   "irr_month": "2022-10",
+   "amount": -200.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-11-30",
+   "irr_month": "2022-11",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2022-12-31",
+   "irr_month": "2022-12",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-01-31",
+   "irr_month": "2023-01",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-02-28",
+   "irr_month": "2023-02",
+   "amount": 500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-03-31",
+   "irr_month": "2023-03",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-04-30",
+   "irr_month": "2023-04",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-05-31",
+   "irr_month": "2023-05",
+   "amount": 600.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-06-30",
+   "irr_month": "2023-06",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-07-31",
+   "irr_month": "2023-07",
+   "amount": 2400.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-08-31",
+   "irr_month": "2023-08",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-09-30",
+   "irr_month": "2023-09",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2023-11-30",
+   "irr_month": "2023-11",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-02-29",
+   "irr_month": "2024-02",
+   "amount": 500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-03-31",
+   "irr_month": "2024-03",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-04-30",
+   "irr_month": "2024-04",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-05-31",
+   "irr_month": "2024-05",
+   "amount": -500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-07-31",
+   "irr_month": "2024-07",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-08-31",
+   "irr_month": "2024-08",
+   "amount": -200.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-09-30",
+   "irr_month": "2024-09",
+   "amount": -300.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-10-31",
+   "irr_month": "2024-10",
+   "amount": -500.0
+  },
+  {
+   "account": "Ember Savings",
+   "date": "2024-11-30",
+   "irr_month": "2024-11",
+   "amount": -200.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2021-06-30",
+   "irr_month": "2021-06",
+   "amount": -1100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2021-09-30",
+   "irr_month": "2021-09",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2021-10-31",
+   "irr_month": "2021-10",
+   "amount": -250.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2021-11-30",
+   "irr_month": "2021-11",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-02-28",
+   "irr_month": "2022-02",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-04-30",
+   "irr_month": "2022-04",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-05-31",
+   "irr_month": "2022-05",
+   "amount": -150.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-06-30",
+   "irr_month": "2022-06",
+   "amount": -250.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-08-31",
+   "irr_month": "2022-08",
+   "amount": -250.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-09-30",
+   "irr_month": "2022-09",
+   "amount": -150.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-11-30",
+   "irr_month": "2022-11",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2022-12-31",
+   "irr_month": "2022-12",
+   "amount": -250.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2023-01-31",
+   "irr_month": "2023-01",
+   "amount": -250.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2023-06-30",
+   "irr_month": "2023-06",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2023-10-31",
+   "irr_month": "2023-10",
+   "amount": -150.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2024-01-31",
+   "irr_month": "2024-01",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2024-02-29",
+   "irr_month": "2024-02",
+   "amount": -100.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2024-08-31",
+   "irr_month": "2024-08",
+   "amount": -150.0
+  },
+  {
+   "account": "Fjord Crypto",
+   "date": "2024-09-30",
+   "irr_month": "2024-09",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-03-31",
+   "irr_month": "2021-03",
+   "amount": -3250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-04-30",
+   "irr_month": "2021-04",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-05-31",
+   "irr_month": "2021-05",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-06-30",
+   "irr_month": "2021-06",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-07-31",
+   "irr_month": "2021-07",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-08-31",
+   "irr_month": "2021-08",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-09-30",
+   "irr_month": "2021-09",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-10-31",
+   "irr_month": "2021-10",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-11-30",
+   "irr_month": "2021-11",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2021-12-31",
+   "irr_month": "2021-12",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-01-31",
+   "irr_month": "2022-01",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-02-28",
+   "irr_month": "2022-02",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-03-31",
+   "irr_month": "2022-03",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-04-30",
+   "irr_month": "2022-04",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-05-31",
+   "irr_month": "2022-05",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-06-30",
+   "irr_month": "2022-06",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-07-31",
+   "irr_month": "2022-07",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-08-31",
+   "irr_month": "2022-08",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-09-30",
+   "irr_month": "2022-09",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-10-31",
+   "irr_month": "2022-10",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-11-30",
+   "irr_month": "2022-11",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2022-12-31",
+   "irr_month": "2022-12",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-01-31",
+   "irr_month": "2023-01",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-02-28",
+   "irr_month": "2023-02",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-03-31",
+   "irr_month": "2023-03",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-04-30",
+   "irr_month": "2023-04",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-05-31",
+   "irr_month": "2023-05",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-06-30",
+   "irr_month": "2023-06",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-07-31",
+   "irr_month": "2023-07",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-08-31",
+   "irr_month": "2023-08",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-09-30",
+   "irr_month": "2023-09",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-10-31",
+   "irr_month": "2023-10",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-11-30",
+   "irr_month": "2023-11",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2023-12-31",
+   "irr_month": "2023-12",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2024-01-31",
+   "irr_month": "2024-01",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2024-02-29",
+   "irr_month": "2024-02",
+   "amount": -250.0
+  },
+  {
+   "account": "Granite Index Fund",
+   "date": "2024-03-31",
+   "irr_month": "2024-03",
+   "amount": 18535.28
+  },
+  {
+   "account": "Home",
+   "date": "2022-08-31",
+   "irr_month": "2022-08",
+   "amount": -335000.0
+  }
+ ],
+ "opening": {
+  "as_of": "2025-01-05",
+  "accounts": {
+   "Alder Brokerage": 40537.74,
+   "Birch Roth IRA": 32839.71,
+   "Cobalt 401(k)": 75743.31,
+   "Dune HSA": 10029.24,
+   "Ember Savings": 10219.56,
+   "Fjord Crypto": 7208.32,
+   "Home": 379854.38
+  },
+  "holdings": {
+   "Alder Brokerage": {
+    "TOTALMKT": {
+     "shares": 64.2173,
+     "amount": 24647.12
+    },
+    "INTLIDX": {
+     "shares": 115.3616,
+     "amount": 8138.17
+    },
+    "BONDIDX": {
+     "shares": 41.5753,
+     "amount": 4808.65
+    },
+    "CASH": 2943.8
+   }
+  },
+  "liabilities": {
+   "Home Loan": {
+    "principal": 259200.46,
+    "next_due": "2025-02-01"
+   },
+   "Car Loan": {
+    "principal": 16525.07,
+    "accrued": 40.41
+   }
+  }
+ }
+}

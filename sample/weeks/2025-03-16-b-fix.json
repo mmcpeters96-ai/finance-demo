@@ -1,0 +1,15 @@
+{
+ "as_of": "2025-03-16",
+ "accounts": {
+  "Ember Savings": 10948.9
+ },
+ "flows": [
+  {
+   "account": "Ember Savings",
+   "type": "contribution",
+   "amount": 1250.0,
+   "date": "2025-03-13",
+   "note": "Transfer from checking, missed in the first save"
+  }
+ ]
+}

@@ -1,0 +1,928 @@
+$ python -m finance init sample/seed.json
+Loaded the opening run 2025-01-05 with 235 historical cash flows. All 8 checks passed.
+
+$ python -m finance run start
+Run 2025-01-12 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-01-12.json
+Saved to run 2025-01-12 (in progress). All 8 checks passed. Backup written.
+cash flow: Dune HSA contribution -300.00 (IRR month 2025-01)
+
+Alder Securities
+  Alder Brokerage: 41,608.63 (last 40,537.74, change +1,070.89; cash flows +0.00; unexplained +1,070.89, +2.64%)
+Birch Funds
+  Birch Roth IRA: 31,312.18 (last 32,839.71, change -1,527.53; cash flows +0.00; unexplained -1,527.53, -4.65%)
+Cobalt Retirement
+  Cobalt 401(k): 74,889.71 (last 75,743.31, change -853.60; cash flows +0.00; unexplained -853.60, -1.13%)
+Dune Health Bank
+  Dune HSA: 10,547.21 (last 10,029.24, change +517.97; cash flows -300.00; unexplained +217.97, +2.17%)
+Ember Bank
+  Ember Savings: 10,227.42 (last 10,219.56, change +7.86; cash flows +0.00; unexplained +7.86, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,211.84 (last 7,208.32, change +3.52; cash flows +0.00; unexplained +3.52, +0.05%)
+Home
+  Home: 377,996.78 (last 379,854.38, change -1,857.60; cash flows +0.00; unexplained -1,857.60, -0.49%)
+Home Loan: principal 259,200.46 (last 259,200.46, paid down 0.00); accrued 469.45 (calculated: 259,200.46 x 6.125% / 12 x months since 2025-01-01); value 259,669.91
+Car Loan: principal 16,525.07 (last 16,525.07, paid down 0.00); accrued 53.88 (read); value 16,578.95
+
+$ python -m finance run complete
+Run 2025-01-12 complete. All 8 checks passed. Backup written.
+Run 2025-01-12 (previous 2025-01-05)
+  After-tax assets: 530,725.80 (change -2,547.87)
+  LT liabilities: 276,248.86 (change +312.21)
+  Net worth: 254,476.94 (change -2,860.08)
+  Total profit: 70,903.37 (change -2,766.87)
+  Weekly interest: 317.94 (change +0.00)
+  Total IRR: 5.9700%
+  Effective rate on LT liabilities: 6.1819%
+
+$ python -m finance run start
+Run 2025-01-19 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-01-19.json
+Saved to run 2025-01-19 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -617.42 (IRR month 2025-01)
+
+Alder Securities
+  Alder Brokerage: 39,715.97 (last 41,608.63, change -1,892.66; cash flows +0.00; unexplained -1,892.66, -4.55%)
+Birch Funds
+  Birch Roth IRA: 31,541.12 (last 31,312.18, change +228.94; cash flows +0.00; unexplained +228.94, +0.73%)
+Cobalt Retirement
+  Cobalt 401(k): 76,321.44 (last 74,889.71, change +1,431.73; cash flows -617.42; unexplained +814.31, +1.09%)
+Dune Health Bank
+  Dune HSA: 10,501.56 (last 10,547.21, change -45.65; cash flows +0.00; unexplained -45.65, -0.43%)
+Ember Bank
+  Ember Savings: 10,235.29 (last 10,227.42, change +7.87; cash flows +0.00; unexplained +7.87, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 6,622.69 (last 7,211.84, change -589.15; cash flows +0.00; unexplained -589.15, -8.17%)
+Home
+  Home: 377,542.87 (last 377,996.78, change -453.91; cash flows +0.00; unexplained -453.91, -0.12%)
+Home Loan: principal 259,200.46 (last 259,200.46, paid down 0.00); accrued 768.19 (calculated: 259,200.46 x 6.125% / 12 x months since 2025-01-01); value 259,968.65
+Car Loan: principal 16,151.13 (last 16,525.07, paid down 373.94); accrued 7.52 (read); value 16,158.65
+
+$ python -m finance run complete
+Run 2025-01-19 complete. All 8 checks passed. Backup written.
+Run 2025-01-19 (previous 2025-01-12)
+  After-tax assets: 529,038.73 (change -1,687.07)
+  LT liabilities: 276,127.30 (change -121.56)
+  Net worth: 252,911.43 (change -1,565.51)
+  Total profit: 68,765.58 (change -2,137.79)
+  Weekly interest: 317.63 (change -0.31)
+  Total IRR: 5.7980%
+  Effective rate on LT liabilities: 6.1849%
+
+$ python -m finance run start
+Run 2025-01-26 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-01-26.json
+Saved to run 2025-01-26 (in progress). All 8 checks passed. Backup written.
+cash flow: Birch Roth IRA contribution -7,000.00 (IRR month 2025-01)
+cash flow: Ember Savings contribution -200.00 (IRR month 2025-01)
+
+Alder Securities
+  Alder Brokerage: 39,151.88 (last 39,715.97, change -564.09; cash flows +0.00; unexplained -564.09, -1.42%)
+Birch Funds
+  Birch Roth IRA: 38,255.42 (last 31,541.12, change +6,714.30; cash flows -7,000.00; unexplained -285.70, -0.91%)
+Cobalt Retirement
+  Cobalt 401(k): 75,480.18 (last 76,321.44, change -841.26; cash flows +0.00; unexplained -841.26, -1.10%)
+Dune Health Bank
+  Dune HSA: 10,439.84 (last 10,501.56, change -61.72; cash flows +0.00; unexplained -61.72, -0.59%)
+Ember Bank
+  Ember Savings: 10,443.16 (last 10,235.29, change +207.87; cash flows -200.00; unexplained +7.87, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,564.62 (last 6,622.69, change +941.93; cash flows +0.00; unexplained +941.93, +14.22%)
+Home
+  Home: 380,254.85 (last 377,542.87, change +2,711.98; cash flows +0.00; unexplained +2,711.98, +0.72%)
+Home Loan: principal 259,200.46 (last 259,200.46, paid down 0.00); accrued 1,066.94 (calculated: 259,200.46 x 6.125% / 12 x months since 2025-01-01); value 260,267.40
+Car Loan: principal 16,151.13 (last 16,151.13, paid down 0.00); accrued 20.69 (read); value 16,171.82
+
+$ python -m finance run complete
+Run 2025-01-26 complete. All 8 checks passed. Backup written.
+Run 2025-01-26 (previous 2025-01-19)
+  After-tax assets: 538,391.54 (change +9,352.81)
+  LT liabilities: 276,439.22 (change +311.92)
+  Net worth: 261,952.32 (change +9,040.89)
+  Total profit: 70,918.40 (change +2,152.81)
+  Weekly interest: 317.63 (change +0.00)
+  Total IRR: 5.9712%
+  Effective rate on LT liabilities: 6.1849%
+
+$ python -m finance run start
+Run 2025-02-02 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-02-02.json
+Saved to run 2025-02-02 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -631.00 (IRR month 2025-01)
+
+Alder Securities
+  Alder Brokerage: 38,954.05 (last 39,151.88, change -197.83; cash flows +0.00; unexplained -197.83, -0.51%)
+Birch Funds
+  Birch Roth IRA: 38,846.14 (last 38,255.42, change +590.72; cash flows +0.00; unexplained +590.72, +1.54%)
+Cobalt Retirement
+  Cobalt 401(k): 74,957.84 (last 75,480.18, change -522.34; cash flows -631.00; unexplained -1,153.34, -1.53%)
+Dune Health Bank
+  Dune HSA: 10,799.57 (last 10,439.84, change +359.73; cash flows +0.00; unexplained +359.73, +3.45%)
+Ember Bank
+  Ember Savings: 10,451.19 (last 10,443.16, change +8.03; cash flows +0.00; unexplained +8.03, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,208.76 (last 7,564.62, change -355.86; cash flows +0.00; unexplained -355.86, -4.70%)
+Home
+  Home: 379,222.87 (last 380,254.85, change -1,031.98; cash flows +0.00; unexplained -1,031.98, -0.27%)
+Home Loan: principal 258,892.03 (last 259,200.46, paid down 308.43); accrued 47.19 (calculated: 258,892.03 x 6.125% / 12 x months since 2025-02-01); value 258,939.22
+Car Loan: principal 16,151.13 (last 16,151.13, paid down 0.00); accrued 33.85 (read); value 16,184.98
+
+$ python -m finance run complete
+Run 2025-02-02 complete. All 8 checks passed. Backup written.
+Run 2025-02-02 (previous 2025-01-26)
+  After-tax assets: 537,285.92 (change -1,105.63)
+  LT liabilities: 275,124.20 (change -1,315.02)
+  Net worth: 262,161.72 (change +209.39)
+  Total profit: 69,352.14 (change -1,566.26)
+  Weekly interest: 317.27 (change -0.36)
+  Total IRR: 5.6473%
+  Effective rate on LT liabilities: 6.1842%
+
+$ python -m finance run start
+Run 2025-02-09 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-02-09.json
+Saved to run 2025-02-09 (in progress). All 8 checks passed. Backup written.
+cash flow: Alder Brokerage contribution -400.00 (IRR month 2025-02)
+
+Alder Securities
+  Alder Brokerage: 39,880.99 (last 38,954.05, change +926.94; cash flows -400.00; unexplained +526.94, +1.35%)
+Birch Funds
+  Birch Roth IRA: 38,715.70 (last 38,846.14, change -130.44; cash flows +0.00; unexplained -130.44, -0.34%)
+Cobalt Retirement
+  Cobalt 401(k): 76,359.52 (last 74,957.84, change +1,401.68; cash flows +0.00; unexplained +1,401.68, +1.87%)
+Dune Health Bank
+  Dune HSA: 10,975.52 (last 10,799.57, change +175.95; cash flows +0.00; unexplained +175.95, +1.63%)
+Ember Bank
+  Ember Savings: 10,459.23 (last 10,451.19, change +8.04; cash flows +0.00; unexplained +8.04, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 6,637.73 (last 7,208.76, change -571.03; cash flows +0.00; unexplained -571.03, -7.92%)
+Home
+  Home: 377,987.84 (last 379,222.87, change -1,235.03; cash flows +0.00; unexplained -1,235.03, -0.33%)
+Home Loan: principal 258,892.03 (last 258,892.03, paid down 0.00); accrued 377.55 (calculated: 258,892.03 x 6.125% / 12 x months since 2025-02-01); value 259,269.58
+Car Loan: principal 16,151.13 (last 16,151.13, paid down 0.00); accrued 47.02 (read); value 16,198.15
+
+$ python -m finance run complete
+Run 2025-02-09 complete. All 8 checks passed. Backup written.
+Run 2025-02-09 (previous 2025-02-02)
+  After-tax assets: 537,436.07 (change +150.15)
+  LT liabilities: 275,467.73 (change +343.53)
+  Net worth: 261,968.34 (change -193.38)
+  Total profit: 69,102.29 (change -249.85)
+  Weekly interest: 317.27 (change +0.00)
+  Total IRR: 5.6278%
+  Effective rate on LT liabilities: 6.1843%
+
+$ python -m finance run start
+Run 2025-02-16 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-02-16.json
+Saved to run 2025-02-16 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -628.06 (IRR month 2025-02)
+cash flow: Dune HSA contribution -300.00 (IRR month 2025-02)
+
+Alder Securities
+  Alder Brokerage: 40,786.00 (last 39,880.99, change +905.01; cash flows +0.00; unexplained +905.01, +2.27%)
+Birch Funds
+  Birch Roth IRA: 38,966.43 (last 38,715.70, change +250.73; cash flows +0.00; unexplained +250.73, +0.65%)
+Cobalt Retirement
+  Cobalt 401(k): 77,534.99 (last 76,359.52, change +1,175.47; cash flows -628.06; unexplained +547.41, +0.72%)
+Dune Health Bank
+  Dune HSA: 11,572.00 (last 10,975.52, change +596.48; cash flows -300.00; unexplained +296.48, +2.70%)
+Ember Bank
+  Ember Savings: 10,467.28 (last 10,459.23, change +8.05; cash flows +0.00; unexplained +8.05, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 6,918.14 (last 6,637.73, change +280.41; cash flows +0.00; unexplained +280.41, +4.22%)
+Home
+  Home: 375,385.25 (last 377,987.84, change -2,602.59; cash flows +0.00; unexplained -2,602.59, -0.69%)
+Home Loan: principal 258,892.03 (last 258,892.03, paid down 0.00); accrued 707.91 (calculated: 258,892.03 x 6.125% / 12 x months since 2025-02-01); value 259,599.94
+Car Loan: principal 15,775.84 (last 16,151.13, paid down 375.29); accrued 1.84 (read); value 15,777.68
+
+$ python -m finance run complete
+Run 2025-02-16 complete. All 8 checks passed. Backup written.
+Run 2025-02-16 (previous 2025-02-09)
+  After-tax assets: 537,571.20 (change +135.13)
+  LT liabilities: 275,377.62 (change -90.11)
+  Net worth: 262,193.58 (change +225.24)
+  Total profit: 68,559.94 (change -542.35)
+  Weekly interest: 316.97 (change -0.30)
+  Total IRR: 5.5856%
+  Effective rate on LT liabilities: 6.1873%
+
+$ python -m finance run start
+Run 2025-02-23 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-02-23.json
+Saved to run 2025-02-23 (in progress). All 8 checks passed. Backup written.
+
+Alder Securities
+  Alder Brokerage: 42,022.63 (last 40,786.00, change +1,236.63; cash flows +0.00; unexplained +1,236.63, +3.03%)
+Birch Funds
+  Birch Roth IRA: 38,970.42 (last 38,966.43, change +3.99; cash flows +0.00; unexplained +3.99, +0.01%)
+Cobalt Retirement
+  Cobalt 401(k): 78,532.24 (last 77,534.99, change +997.25; cash flows +0.00; unexplained +997.25, +1.29%)
+Dune Health Bank
+  Dune HSA: 11,356.71 (last 11,572.00, change -215.29; cash flows +0.00; unexplained -215.29, -1.86%)
+Ember Bank
+  Ember Savings: 10,475.33 (last 10,467.28, change +8.05; cash flows +0.00; unexplained +8.05, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 6,762.02 (last 6,918.14, change -156.12; cash flows +0.00; unexplained -156.12, -2.26%)
+Home
+  Home: 376,227.94 (last 375,385.25, change +842.69; cash flows +0.00; unexplained +842.69, +0.22%)
+Home Loan: principal 258,892.03 (last 258,892.03, paid down 0.00); accrued 1,038.26 (calculated: 258,892.03 x 6.125% / 12 x months since 2025-02-01); value 259,930.29
+Car Loan: principal 15,775.84 (last 15,775.84, paid down 0.00); accrued 14.70 (read); value 15,790.54
+
+$ python -m finance run complete
+Run 2025-02-23 complete. All 8 checks passed. Backup written.
+Run 2025-02-23 (previous 2025-02-16)
+  After-tax assets: 540,077.27 (change +2,506.07)
+  LT liabilities: 275,720.83 (change +343.21)
+  Net worth: 264,356.44 (change +2,162.86)
+  Total profit: 71,066.01 (change +2,506.07)
+  Weekly interest: 316.97 (change +0.00)
+  Total IRR: 5.7804%
+  Effective rate on LT liabilities: 6.1873%
+
+$ python -m finance run start
+Run 2025-03-02 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-03-02.json
+Saved to run 2025-03-02 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -583.09 (IRR month 2025-02)
+
+Alder Securities
+  Alder Brokerage: 41,267.52 (last 42,022.63, change -755.11; cash flows +0.00; unexplained -755.11, -1.80%)
+Birch Funds
+  Birch Roth IRA: 39,149.80 (last 38,970.42, change +179.38; cash flows +0.00; unexplained +179.38, +0.46%)
+Cobalt Retirement
+  Cobalt 401(k): 78,641.64 (last 78,532.24, change +109.40; cash flows -583.09; unexplained -473.69, -0.60%)
+Dune Health Bank
+  Dune HSA: 11,181.78 (last 11,356.71, change -174.93; cash flows +0.00; unexplained -174.93, -1.54%)
+Ember Bank
+  Ember Savings: 10,483.39 (last 10,475.33, change +8.06; cash flows +0.00; unexplained +8.06, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 6,188.60 (last 6,762.02, change -573.42; cash flows +0.00; unexplained -573.42, -8.48%)
+Home
+  Home: 375,464.70 (last 376,227.94, change -763.24; cash flows +0.00; unexplained -763.24, -0.20%)
+Home Loan: principal 258,582.03 (last 258,892.03, paid down 310.00); accrued 42.58 (calculated: 258,582.03 x 6.125% / 12 x months since 2025-03-01); value 258,624.61
+Car Loan: principal 15,775.84 (last 15,775.84, paid down 0.00); accrued 27.55 (read); value 15,803.39
+
+$ python -m finance run complete
+Run 2025-03-02 complete. All 8 checks passed. Backup written.
+Run 2025-03-02 (previous 2025-02-23)
+  After-tax assets: 538,125.11 (change -1,952.17)
+  LT liabilities: 274,428.00 (change -1,292.83)
+  Net worth: 263,697.11 (change -659.34)
+  Total profit: 68,688.19 (change -2,377.82)
+  Weekly interest: 316.61 (change -0.36)
+  Total IRR: 5.4118%
+  Effective rate on LT liabilities: 6.1867%
+
+$ python -m finance run start
+Run 2025-03-09 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-03-09.json
+Saved to run 2025-03-09 (in progress). All 8 checks passed. Backup written.
+cash flow: Alder Brokerage contribution -750.00 (IRR month 2025-03)
+cash flow: Ember Savings withdrawal +800.00 (IRR month 2025-03)
+
+Alder Securities
+  Alder Brokerage: 42,279.43 (last 41,267.52, change +1,011.91; cash flows -750.00; unexplained +261.91, +0.63%)
+Birch Funds
+  Birch Roth IRA: 39,902.05 (last 39,149.80, change +752.25; cash flows +0.00; unexplained +752.25, +1.92%)
+Cobalt Retirement
+  Cobalt 401(k): 77,249.89 (last 78,641.64, change -1,391.75; cash flows +0.00; unexplained -1,391.75, -1.77%)
+Dune Health Bank
+  Dune HSA: 11,053.51 (last 11,181.78, change -128.27; cash flows +0.00; unexplained -128.27, -1.15%)
+Ember Bank
+  Ember Savings: 9,691.45 (last 10,483.39, change -791.94; cash flows +800.00; unexplained +8.06, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 5,614.21 (last 6,188.60, change -574.39; cash flows +0.00; unexplained -574.39, -9.28%)
+Home
+  Home: 374,998.60 (last 375,464.70, change -466.10; cash flows +0.00; unexplained -466.10, -0.12%)
+Home Loan: principal 258,582.03 (last 258,582.03, paid down 0.00); accrued 340.61 (calculated: 258,582.03 x 6.125% / 12 x months since 2025-03-01); value 258,922.64
+Car Loan: principal 15,775.84 (last 15,775.84, paid down 0.00); accrued 40.41 (read); value 15,816.25
+
+$ python -m finance run complete
+Run 2025-03-09 complete. All 8 checks passed. Backup written.
+Run 2025-03-09 (previous 2025-03-02)
+  After-tax assets: 536,947.22 (change -1,177.88)
+  LT liabilities: 274,738.89 (change +310.89)
+  Net worth: 262,208.33 (change -1,488.77)
+  Total profit: 67,560.31 (change -1,127.88)
+  Weekly interest: 316.61 (change +0.00)
+  Total IRR: 5.3269%
+  Effective rate on LT liabilities: 6.1867%
+
+$ python -m finance run start
+Run 2025-03-16 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-03-16-a.json
+Saved to run 2025-03-16 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -604.80 (IRR month 2025-03)
+cash flow: Dune HSA contribution -300.00 (IRR month 2025-03)
+
+Alder Securities
+  Alder Brokerage: 41,059.59 (last 42,279.43, change -1,219.84; cash flows +0.00; unexplained -1,219.84, -2.89%)
+Birch Funds
+  Birch Roth IRA: 40,260.00 (last 39,902.05, change +357.95; cash flows +0.00; unexplained +357.95, +0.90%)
+Cobalt Retirement
+  Cobalt 401(k): 76,729.12 (last 77,249.89, change -520.77; cash flows -604.80; unexplained -1,125.57, -1.46%)
+Dune Health Bank
+  Dune HSA: 11,079.99 (last 11,053.51, change +26.48; cash flows -300.00; unexplained -273.52, -2.47%)
+Ember Bank
+  Ember Savings: 10,948.90 (last 9,691.45, change +1,257.45; cash flows +0.00; unexplained +1,257.45, +12.97%)  FLAG: over $50 or 0.5% (savings): check for a missing cash flow
+Fjord Exchange
+  Fjord Crypto: 6,557.20 (last 5,614.21, change +942.99; cash flows +0.00; unexplained +942.99, +16.80%)
+Home
+  Home: 377,575.21 (last 374,998.60, change +2,576.61; cash flows +0.00; unexplained +2,576.61, +0.69%)
+Home Loan: principal 258,582.03 (last 258,582.03, paid down 0.00); accrued 638.64 (calculated: 258,582.03 x 6.125% / 12 x months since 2025-03-01); value 259,220.67
+Car Loan: principal 15,393.68 (last 15,775.84, paid down 382.16); accrued 1.79 (read); value 15,395.47
+
+$ python -m finance run save sample/weeks/2025-03-16-b-fix.json
+Saved to run 2025-03-16 (in progress). All 8 checks passed. Backup written.
+cash flow: Ember Savings contribution -1,250.00 (IRR month 2025-03)
+
+Ember Bank
+  Ember Savings: 10,948.90 (last 9,691.45, change +1,257.45; cash flows -1,250.00; unexplained +7.45, +0.08%)
+
+$ python -m finance run complete
+Run 2025-03-16 complete. All 8 checks passed. Backup written.
+Run 2025-03-16 (previous 2025-03-09)
+  After-tax assets: 540,501.55 (change +3,554.33)
+  LT liabilities: 274,616.14 (change -122.75)
+  Net worth: 265,885.41 (change +3,677.08)
+  Total profit: 69,204.13 (change +1,643.82)
+  Weekly interest: 316.30 (change -0.31)
+  Total IRR: 5.4506%
+  Effective rate on LT liabilities: 6.1897%
+
+$ python -m finance run start
+Run 2025-03-23 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-03-23.json
+Saved to run 2025-03-23 (in progress). All 8 checks passed. Backup written.
+
+Alder Securities
+  Alder Brokerage: 41,498.43 (last 41,059.59, change +438.84; cash flows +0.00; unexplained +438.84, +1.07%)
+Birch Funds
+  Birch Roth IRA: 40,617.54 (last 40,260.00, change +357.54; cash flows +0.00; unexplained +357.54, +0.89%)
+Cobalt Retirement
+  Cobalt 401(k): 81,250.24 (last 76,729.12, change +4,521.12; cash flows +0.00; unexplained +4,521.12, +5.89%)  FLAG: over $1,000 and 5% (market): check for a missing cash flow
+Dune Health Bank
+  Dune HSA: 11,354.12 (last 11,079.99, change +274.13; cash flows +0.00; unexplained +274.13, +2.47%)
+Ember Bank
+  Ember Savings: 10,957.32 (last 10,948.90, change +8.42; cash flows +0.00; unexplained +8.42, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,272.09 (last 6,557.20, change +714.89; cash flows +0.00; unexplained +714.89, +10.90%)
+Home
+  Home: 378,481.13 (last 377,575.21, change +905.92; cash flows +0.00; unexplained +905.92, +0.24%)
+Home Loan: principal 258,582.03 (last 258,582.03, paid down 0.00); accrued 936.66 (calculated: 258,582.03 x 6.125% / 12 x months since 2025-03-01); value 259,518.69
+Car Loan: principal 15,393.68 (last 15,393.68, paid down 0.00); accrued 14.34 (read); value 15,408.02
+
+$ python -m finance run complete
+Run 2025-03-23 complete. All 8 checks passed. Backup written.
+Run 2025-03-23 (previous 2025-03-16)
+  After-tax assets: 546,427.69 (change +5,926.14)
+  LT liabilities: 274,926.71 (change +310.57)
+  Net worth: 271,500.98 (change +5,615.57)
+  Total profit: 75,130.27 (change +5,926.14)
+  Weekly interest: 316.30 (change +0.00)
+  Total IRR: 5.8945%
+  Effective rate on LT liabilities: 6.1897%
+
+$ python -m finance run start
+Run 2025-03-30 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-03-30.json
+Saved to run 2025-03-30 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -630.74 (IRR month 2025-03)
+cash flow: Ember Savings contribution -300.00 (IRR month 2025-03)
+
+Alder Securities
+  Alder Brokerage: 39,769.21 (last 41,498.43, change -1,729.22; cash flows +0.00; unexplained -1,729.22, -4.17%)
+Birch Funds
+  Birch Roth IRA: 42,092.87 (last 40,617.54, change +1,475.33; cash flows +0.00; unexplained +1,475.33, +3.63%)
+Cobalt Retirement
+  Cobalt 401(k): 79,694.45 (last 81,250.24, change -1,555.79; cash flows -630.74; unexplained -2,186.53, -2.69%)
+Dune Health Bank
+  Dune HSA: 11,589.39 (last 11,354.12, change +235.27; cash flows +0.00; unexplained +235.27, +2.07%)
+Ember Bank
+  Ember Savings: 11,265.75 (last 10,957.32, change +308.43; cash flows -300.00; unexplained +8.43, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,863.69 (last 7,272.09, change +591.60; cash flows +0.00; unexplained +591.60, +8.14%)
+Home
+  Home: 378,070.29 (last 378,481.13, change -410.84; cash flows +0.00; unexplained -410.84, -0.11%)
+Home Loan: principal 258,582.03 (last 258,582.03, paid down 0.00); accrued 1,234.69 (calculated: 258,582.03 x 6.125% / 12 x months since 2025-03-01); value 259,816.72
+Car Loan: principal 15,393.68 (last 15,393.68, paid down 0.00); accrued 26.89 (read); value 15,420.57
+
+$ python -m finance run complete
+Run 2025-03-30 complete. All 8 checks passed. Backup written.
+Run 2025-03-30 (previous 2025-03-23)
+  After-tax assets: 545,699.01 (change -728.68)
+  LT liabilities: 275,237.29 (change +310.58)
+  Net worth: 270,461.72 (change -1,039.26)
+  Total profit: 73,641.15 (change -1,489.12)
+  Weekly interest: 316.30 (change +0.00)
+  Total IRR: 5.7832%
+  Effective rate on LT liabilities: 6.1898%
+
+$ python -m finance run start
+Run 2025-04-06 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-04-06.json
+Saved to run 2025-04-06 (in progress). All 8 checks passed. Backup written.
+cash flow: Alder Brokerage contribution -400.00 (IRR month 2025-04)
+
+Alder Securities
+  Alder Brokerage: 39,541.70 (last 39,769.21, change -227.51; cash flows -400.00; unexplained -627.51, -1.58%)
+Birch Funds
+  Birch Roth IRA: 42,191.62 (last 42,092.87, change +98.75; cash flows +0.00; unexplained +98.75, +0.23%)
+Cobalt Retirement
+  Cobalt 401(k): 81,309.56 (last 79,694.45, change +1,615.11; cash flows +0.00; unexplained +1,615.11, +2.03%)
+Dune Health Bank
+  Dune HSA: 11,339.00 (last 11,589.39, change -250.39; cash flows +0.00; unexplained -250.39, -2.16%)
+Ember Bank
+  Ember Savings: 11,274.42 (last 11,265.75, change +8.67; cash flows +0.00; unexplained +8.67, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,390.47 (last 7,863.69, change -473.22; cash flows +0.00; unexplained -473.22, -6.02%)
+Home
+  Home: 377,619.17 (last 378,070.29, change -451.12; cash flows +0.00; unexplained -451.12, -0.12%)
+Home Loan: principal 258,070.45 (last 258,582.03, paid down 511.58); accrued 219.54 (calculated: 258,070.45 x 6.125% / 12 x months since 2025-04-01); value 258,289.99
+Car Loan: principal 15,393.68 (last 15,393.68, paid down 0.00); accrued 39.43 (read); value 15,433.11
+
+$ python -m finance run complete
+Run 2025-04-06 complete. All 8 checks passed. Backup written.
+Run 2025-04-06 (previous 2025-03-30)
+  After-tax assets: 545,650.83 (change -48.18)
+  LT liabilities: 273,723.10 (change -1,514.19)
+  Net worth: 271,927.73 (change +1,466.01)
+  Total profit: 73,192.97 (change -448.18)
+  Weekly interest: 315.69 (change -0.61)
+  Total IRR: 5.5658%
+  Effective rate on LT liabilities: 6.1891%
+
+$ python -m finance run start
+Run 2025-04-13 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-04-13.json
+Saved to run 2025-04-13 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -572.55 (IRR month 2025-04)
+cash flow: Dune HSA contribution -300.00 (IRR month 2025-04)
+cash flow: Fjord Crypto contribution -250.00 (IRR month 2025-04)
+
+Alder Securities
+  Alder Brokerage: 38,032.21 (last 39,541.70, change -1,509.49; cash flows +0.00; unexplained -1,509.49, -3.82%)
+Birch Funds
+  Birch Roth IRA: 43,139.79 (last 42,191.62, change +948.17; cash flows +0.00; unexplained +948.17, +2.25%)
+Cobalt Retirement
+  Cobalt 401(k): 83,645.77 (last 81,309.56, change +2,336.21; cash flows -572.55; unexplained +1,763.66, +2.17%)
+Dune Health Bank
+  Dune HSA: 11,917.95 (last 11,339.00, change +578.95; cash flows -300.00; unexplained +278.95, +2.46%)
+Ember Bank
+  Ember Savings: 11,283.09 (last 11,274.42, change +8.67; cash flows +0.00; unexplained +8.67, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,699.69 (last 7,390.47, change +309.22; cash flows -250.00; unexplained +59.22, +0.80%)
+Home
+  Home: 377,222.96 (last 377,619.17, change -396.21; cash flows +0.00; unexplained -396.21, -0.10%)
+Home Loan: principal 258,070.45 (last 258,070.45, paid down 0.00); accrued 526.89 (calculated: 258,070.45 x 6.125% / 12 x months since 2025-04-01); value 258,597.34
+Car Loan: principal 15,393.68 (last 15,393.68, paid down 0.00); accrued 51.98 (read); value 15,445.66
+
+$ python -m finance run complete
+Run 2025-04-13 complete. All 8 checks passed. Backup written.
+Run 2025-04-13 (previous 2025-04-06)
+  After-tax assets: 547,139.26 (change +1,488.43)
+  LT liabilities: 274,043.00 (change +319.90)
+  Net worth: 273,096.26 (change +1,168.53)
+  Total profit: 73,794.43 (change +601.47)
+  Weekly interest: 315.69 (change +0.00)
+  Total IRR: 5.6093%
+  Effective rate on LT liabilities: 6.1891%
+
+$ python -m finance run start
+Run 2025-04-20 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-04-20.json
+Saved to run 2025-04-20 (in progress). All 8 checks passed. Backup written.
+
+Alder Securities
+  Alder Brokerage: 36,903.08 (last 38,032.21, change -1,129.13; cash flows +0.00; unexplained -1,129.13, -2.97%)
+Birch Funds
+  Birch Roth IRA: 43,917.77 (last 43,139.79, change +777.98; cash flows +0.00; unexplained +777.98, +1.80%)
+Cobalt Retirement
+  Cobalt 401(k): 83,413.47 (last 83,645.77, change -232.30; cash flows +0.00; unexplained -232.30, -0.28%)
+Dune Health Bank
+  Dune HSA: 11,921.55 (last 11,917.95, change +3.60; cash flows +0.00; unexplained +3.60, +0.03%)
+Ember Bank
+  Ember Savings: 11,291.77 (last 11,283.09, change +8.68; cash flows +0.00; unexplained +8.68, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 8,328.94 (last 7,699.69, change +629.25; cash flows +0.00; unexplained +629.25, +8.17%)
+Home
+  Home: 376,719.52 (last 377,222.96, change -503.44; cash flows +0.00; unexplained -503.44, -0.13%)
+Home Loan: principal 258,070.45 (last 258,070.45, paid down 0.00); accrued 834.25 (calculated: 258,070.45 x 6.125% / 12 x months since 2025-04-01); value 258,904.70
+Car Loan: principal 15,015.65 (last 15,393.68, paid down 378.03); accrued 8.74 (read); value 15,024.39
+
+$ python -m finance run complete
+Run 2025-04-20 complete. All 8 checks passed. Backup written.
+Run 2025-04-20 (previous 2025-04-13)
+  After-tax assets: 546,755.64 (change -383.61)
+  LT liabilities: 273,929.09 (change -113.91)
+  Net worth: 272,826.55 (change -269.70)
+  Total profit: 73,410.82 (change -383.61)
+  Weekly interest: 315.38 (change -0.31)
+  Total IRR: 5.5815%
+  Effective rate on LT liabilities: 6.1921%
+
+$ python -m finance run start
+Run 2025-04-27 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-04-27.json
+Saved to run 2025-04-27 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -560.92 (IRR month 2025-04)
+cash flow: Ember Savings contribution -500.00 (IRR month 2025-04)
+
+Alder Securities
+  Alder Brokerage: 35,576.37 (last 36,903.08, change -1,326.71; cash flows +0.00; unexplained -1,326.71, -3.60%)
+Birch Funds
+  Birch Roth IRA: 44,318.65 (last 43,917.77, change +400.88; cash flows +0.00; unexplained +400.88, +0.91%)
+Cobalt Retirement
+  Cobalt 401(k): 83,139.90 (last 83,413.47, change -273.57; cash flows -560.92; unexplained -834.49, -1.00%)
+Dune Health Bank
+  Dune HSA: 11,911.36 (last 11,921.55, change -10.19; cash flows +0.00; unexplained -10.19, -0.09%)
+Ember Bank
+  Ember Savings: 11,800.46 (last 11,291.77, change +508.69; cash flows -500.00; unexplained +8.69, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 8,459.05 (last 8,328.94, change +130.11; cash flows +0.00; unexplained +130.11, +1.56%)
+Home
+  Home: 377,542.12 (last 376,719.52, change +822.60; cash flows +0.00; unexplained +822.60, +0.22%)
+Home Loan: principal 258,070.45 (last 258,070.45, paid down 0.00); accrued 1,141.60 (calculated: 258,070.45 x 6.125% / 12 x months since 2025-04-01); value 259,212.05
+Car Loan: principal 15,015.65 (last 15,015.65, paid down 0.00); accrued 20.98 (read); value 15,036.63
+
+$ python -m finance run complete
+Run 2025-04-27 complete. All 8 checks passed. Backup written.
+Run 2025-04-27 (previous 2025-04-20)
+  After-tax assets: 547,084.07 (change +328.43)
+  LT liabilities: 274,248.68 (change +319.59)
+  Net worth: 272,835.39 (change +8.84)
+  Total profit: 72,829.78 (change -581.05)
+  Weekly interest: 315.38 (change +0.00)
+  Total IRR: 5.5395%
+  Effective rate on LT liabilities: 6.1921%
+
+$ python -m finance run start
+Run 2025-05-04 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-05-04.json
+Saved to run 2025-05-04 (in progress). All 8 checks passed. Backup written.
+cash flow: Alder Brokerage contribution -400.00 (IRR month 2025-05)
+
+Alder Securities
+  Alder Brokerage: 36,376.63 (last 35,576.37, change +800.26; cash flows -400.00; unexplained +400.26, +1.13%)
+Birch Funds
+  Birch Roth IRA: 44,930.58 (last 44,318.65, change +611.93; cash flows +0.00; unexplained +611.93, +1.38%)
+Cobalt Retirement
+  Cobalt 401(k): 83,018.75 (last 83,139.90, change -121.15; cash flows +0.00; unexplained -121.15, -0.15%)
+Dune Health Bank
+  Dune HSA: 12,319.62 (last 11,911.36, change +408.26; cash flows +0.00; unexplained +408.26, +3.43%)
+Ember Bank
+  Ember Savings: 11,809.54 (last 11,800.46, change +9.08; cash flows +0.00; unexplained +9.08, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,817.24 (last 8,459.05, change -641.81; cash flows +0.00; unexplained -641.81, -7.59%)
+Home
+  Home: 378,318.89 (last 377,542.12, change +776.77; cash flows +0.00; unexplained +776.77, +0.21%)
+Home Loan: principal 257,556.25 (last 258,070.45, paid down 514.20); accrued 127.22 (calculated: 257,556.25 x 6.125% / 12 x months since 2025-05-01); value 257,683.47
+Car Loan: principal 15,015.65 (last 15,015.65, paid down 0.00); accrued 33.22 (read); value 15,048.87
+
+$ python -m finance run complete
+Run 2025-05-04 complete. All 8 checks passed. Backup written.
+Run 2025-05-04 (previous 2025-04-27)
+  After-tax assets: 548,849.89 (change +1,765.82)
+  LT liabilities: 272,732.34 (change -1,516.34)
+  Net worth: 276,117.55 (change +3,282.16)
+  Total profit: 74,195.60 (change +1,365.82)
+  Weekly interest: 314.78 (change -0.60)
+  Total IRR: 5.4627%
+  Effective rate on LT liabilities: 6.1914%
+
+$ python -m finance run start
+Run 2025-05-11 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-05-11.json
+Saved to run 2025-05-11 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -634.49 (IRR month 2025-05)
+cash flow: Fjord Crypto contribution -250.00 (IRR month 2025-05)
+
+Alder Securities
+  Alder Brokerage: 36,884.00 (last 36,376.63, change +507.37; cash flows +0.00; unexplained +507.37, +1.39%)
+Birch Funds
+  Birch Roth IRA: 44,113.87 (last 44,930.58, change -816.71; cash flows +0.00; unexplained -816.71, -1.82%)
+Cobalt Retirement
+  Cobalt 401(k): 84,848.30 (last 83,018.75, change +1,829.55; cash flows -634.49; unexplained +1,195.06, +1.44%)
+Dune Health Bank
+  Dune HSA: 12,459.19 (last 12,319.62, change +139.57; cash flows +0.00; unexplained +139.57, +1.13%)
+Ember Bank
+  Ember Savings: 11,818.62 (last 11,809.54, change +9.08; cash flows +0.00; unexplained +9.08, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 9,459.71 (last 7,817.24, change +1,642.47; cash flows -250.00; unexplained +1,392.47, +17.81%)  FLAG: over $1,000 and 5% (market): check for a missing cash flow
+Home
+  Home: 376,804.80 (last 378,318.89, change -1,514.09; cash flows +0.00; unexplained -1,514.09, -0.40%)
+Home Loan: principal 257,556.25 (last 257,556.25, paid down 0.00); accrued 424.07 (calculated: 257,556.25 x 6.125% / 12 x months since 2025-05-01); value 257,980.32
+Car Loan: principal 15,015.65 (last 15,015.65, paid down 0.00); accrued 45.46 (read); value 15,061.11
+
+$ python -m finance run complete
+Run 2025-05-11 complete. All 8 checks passed. Backup written.
+Run 2025-05-11 (previous 2025-05-04)
+  After-tax assets: 550,115.47 (change +1,265.58)
+  LT liabilities: 273,041.43 (change +309.09)
+  Net worth: 277,074.04 (change +956.49)
+  Total profit: 74,748.00 (change +552.40)
+  Weekly interest: 314.78 (change +0.00)
+  Total IRR: 5.5014%
+  Effective rate on LT liabilities: 6.1915%
+
+$ python -m finance run start
+Run 2025-05-18 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-05-18.json
+Saved to run 2025-05-18 (in progress). All 8 checks passed. Backup written.
+cash flow: Dune HSA contribution -300.00 (IRR month 2025-05)
+
+Alder Securities
+  Alder Brokerage: 35,700.18 (last 36,884.00, change -1,183.82; cash flows +0.00; unexplained -1,183.82, -3.21%)
+Birch Funds
+  Birch Roth IRA: 44,009.53 (last 44,113.87, change -104.34; cash flows +0.00; unexplained -104.34, -0.24%)
+Cobalt Retirement
+  Cobalt 401(k): 83,782.73 (last 84,848.30, change -1,065.57; cash flows +0.00; unexplained -1,065.57, -1.26%)
+Dune Health Bank
+  Dune HSA: 12,724.09 (last 12,459.19, change +264.90; cash flows -300.00; unexplained -35.10, -0.28%)
+Ember Bank
+  Ember Savings: 11,827.71 (last 11,818.62, change +9.09; cash flows +0.00; unexplained +9.09, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 9,926.24 (last 9,459.71, change +466.53; cash flows +0.00; unexplained +466.53, +4.93%)
+Home
+  Home: 375,912.01 (last 376,804.80, change -892.79; cash flows +0.00; unexplained -892.79, -0.24%)
+Home Loan: principal 257,556.25 (last 257,556.25, paid down 0.00); accrued 720.92 (calculated: 257,556.25 x 6.125% / 12 x months since 2025-05-01); value 258,277.17
+Car Loan: principal 14,634.51 (last 15,015.65, paid down 381.14); accrued 5.11 (read); value 14,639.62
+
+$ python -m finance run complete
+Run 2025-05-18 complete. All 8 checks passed. Backup written.
+Run 2025-05-18 (previous 2025-05-11)
+  After-tax assets: 547,825.65 (change -2,289.82)
+  LT liabilities: 272,916.79 (change -124.64)
+  Net worth: 274,908.86 (change -2,165.18)
+  Total profit: 72,239.18 (change -2,508.82)
+  Weekly interest: 314.47 (change -0.31)
+  Total IRR: 5.3256%
+  Effective rate on LT liabilities: 6.1944%
+
+$ python -m finance run start
+Run 2025-05-25 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-05-25.json
+Saved to run 2025-05-25 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -608.10 (IRR month 2025-05)
+
+Alder Securities
+  Alder Brokerage: 35,721.91 (last 35,700.18, change +21.73; cash flows +0.00; unexplained +21.73, +0.06%)
+Birch Funds
+  Birch Roth IRA: 44,870.51 (last 44,009.53, change +860.98; cash flows +0.00; unexplained +860.98, +1.96%)
+Cobalt Retirement
+  Cobalt 401(k): 85,182.20 (last 83,782.73, change +1,399.47; cash flows -608.10; unexplained +791.37, +0.94%)
+Dune Health Bank
+  Dune HSA: 12,944.24 (last 12,724.09, change +220.15; cash flows +0.00; unexplained +220.15, +1.73%)
+Ember Bank
+  Ember Savings: 11,836.81 (last 11,827.71, change +9.10; cash flows +0.00; unexplained +9.10, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 9,417.99 (last 9,926.24, change -508.25; cash flows +0.00; unexplained -508.25, -5.12%)
+Home
+  Home: 374,211.61 (last 375,912.01, change -1,700.40; cash flows +0.00; unexplained -1,700.40, -0.45%)
+Home Loan: principal 257,556.25 (last 257,556.25, paid down 0.00); accrued 1,017.76 (calculated: 257,556.25 x 6.125% / 12 x months since 2025-05-01); value 258,574.01
+Car Loan: principal 14,634.51 (last 14,634.51, paid down 0.00); accrued 17.04 (read); value 14,651.55
+
+$ python -m finance run complete
+Run 2025-05-25 complete. All 8 checks passed. Backup written.
+Run 2025-05-25 (previous 2025-05-18)
+  After-tax assets: 547,691.13 (change -134.52)
+  LT liabilities: 273,225.56 (change +308.77)
+  Net worth: 274,465.57 (change -443.29)
+  Total profit: 71,660.75 (change -578.43)
+  Weekly interest: 314.47 (change +0.00)
+  Total IRR: 5.2850%
+  Effective rate on LT liabilities: 6.1945%
+
+$ python -m finance run start
+Run 2025-06-01 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-06-01.json
+Saved to run 2025-06-01 (in progress). All 8 checks passed. Backup written.
+
+Alder Securities
+  Alder Brokerage: 36,858.85 (last 35,721.91, change +1,136.94; cash flows +0.00; unexplained +1,136.94, +3.18%)
+Birch Funds
+  Birch Roth IRA: 44,854.69 (last 44,870.51, change -15.82; cash flows +0.00; unexplained -15.82, -0.04%)
+Cobalt Retirement
+  Cobalt 401(k): 85,400.69 (last 85,182.20, change +218.49; cash flows +0.00; unexplained +218.49, +0.26%)
+Dune Health Bank
+  Dune HSA: 13,031.31 (last 12,944.24, change +87.07; cash flows +0.00; unexplained +87.07, +0.67%)
+Ember Bank
+  Ember Savings: 11,845.92 (last 11,836.81, change +9.11; cash flows +0.00; unexplained +9.11, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 11,002.42 (last 9,417.99, change +1,584.43; cash flows +0.00; unexplained +1,584.43, +16.82%)  FLAG: over $1,000 and 5% (market): check for a missing cash flow
+Home
+  Home: 373,537.52 (last 374,211.61, change -674.09; cash flows +0.00; unexplained -674.09, -0.18%)
+Home Loan: principal 257,239.43 (last 257,556.25, paid down 316.82); accrued 0.00 (calculated: 257,239.43 x 6.125% / 12 x months since 2025-06-01); value 257,239.43
+Car Loan: principal 14,634.51 (last 14,634.51, paid down 0.00); accrued 28.97 (read); value 14,663.48
+
+$ python -m finance run complete
+Run 2025-06-01 complete. All 8 checks passed. Backup written.
+Run 2025-06-01 (previous 2025-05-25)
+  After-tax assets: 549,954.76 (change +2,263.63)
+  LT liabilities: 271,902.91 (change -1,322.65)
+  Net worth: 278,051.85 (change +3,586.28)
+  Total profit: 73,924.38 (change +2,263.63)
+  Weekly interest: 314.10 (change -0.37)
+  Total IRR: 5.2788%
+  Effective rate on LT liabilities: 6.1939%
+
+$ python -m finance run start
+Run 2025-06-08 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-06-08.json
+Saved to run 2025-06-08 (in progress). All 8 checks passed. Backup written.
+cash flow: Alder Brokerage contribution -400.00 (IRR month 2025-06)
+cash flow: Cobalt 401(k) contribution -626.56 (IRR month 2025-06)
+
+Alder Securities
+  Alder Brokerage: 37,375.72 (last 36,858.85, change +516.87; cash flows -400.00; unexplained +116.87, +0.32%)
+Birch Funds
+  Birch Roth IRA: 43,082.68 (last 44,854.69, change -1,772.01; cash flows +0.00; unexplained -1,772.01, -3.95%)
+Cobalt Retirement
+  Cobalt 401(k): 83,985.55 (last 85,400.69, change -1,415.14; cash flows -626.56; unexplained -2,041.70, -2.39%)
+Dune Health Bank
+  Dune HSA: 13,108.71 (last 13,031.31, change +77.40; cash flows +0.00; unexplained +77.40, +0.59%)
+Ember Bank
+  Ember Savings: 11,855.03 (last 11,845.92, change +9.11; cash flows +0.00; unexplained +9.11, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 10,268.86 (last 11,002.42, change -733.56; cash flows +0.00; unexplained -733.56, -6.67%)
+Home
+  Home: 375,531.80 (last 373,537.52, change +1,994.28; cash flows +0.00; unexplained +1,994.28, +0.53%)
+Home Loan: principal 257,239.43 (last 257,239.43, paid down 0.00); accrued 306.37 (calculated: 257,239.43 x 6.125% / 12 x months since 2025-06-01); value 257,545.80
+Car Loan: principal 14,634.51 (last 14,634.51, paid down 0.00); accrued 40.90 (read); value 14,675.41
+
+$ python -m finance run complete
+Run 2025-06-08 complete. All 8 checks passed. Backup written.
+Run 2025-06-08 (previous 2025-06-01)
+  After-tax assets: 548,992.90 (change -961.86)
+  LT liabilities: 272,221.21 (change +318.30)
+  Net worth: 276,771.69 (change -1,280.16)
+  Total profit: 72,105.13 (change -1,819.25)
+  Weekly interest: 314.10 (change +0.00)
+  Total IRR: 5.1552%
+  Effective rate on LT liabilities: 6.1939%
+
+$ python -m finance run start
+Run 2025-06-15 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-06-15.json
+Saved to run 2025-06-15 (in progress). All 8 checks passed. Backup written.
+cash flow: Dune HSA contribution -300.00 (IRR month 2025-06)
+
+Alder Securities
+  Alder Brokerage: 38,316.20 (last 37,375.72, change +940.48; cash flows +0.00; unexplained +940.48, +2.52%)
+Birch Funds
+  Birch Roth IRA: 42,953.32 (last 43,082.68, change -129.36; cash flows +0.00; unexplained -129.36, -0.30%)
+Cobalt Retirement
+  Cobalt 401(k): 84,139.36 (last 83,985.55, change +153.81; cash flows +0.00; unexplained +153.81, +0.18%)
+Dune Health Bank
+  Dune HSA: 13,546.90 (last 13,108.71, change +438.19; cash flows -300.00; unexplained +138.19, +1.05%)
+Ember Bank
+  Ember Savings: 11,864.15 (last 11,855.03, change +9.12; cash flows +0.00; unexplained +9.12, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 9,031.51 (last 10,268.86, change -1,237.35; cash flows +0.00; unexplained -1,237.35, -12.05%)  FLAG: over $1,000 and 5% (market): check for a missing cash flow
+Home
+  Home: 375,219.99 (last 375,531.80, change -311.81; cash flows +0.00; unexplained -311.81, -0.08%)
+Home Loan: principal 257,239.43 (last 257,239.43, paid down 0.00); accrued 612.73 (calculated: 257,239.43 x 6.125% / 12 x months since 2025-06-01); value 257,852.16
+Car Loan: principal 14,253.74 (last 14,634.51, paid down 380.77); accrued 0.00 (read); value 14,253.74
+
+$ python -m finance run complete
+Run 2025-06-15 complete. All 8 checks passed. Backup written.
+Run 2025-06-15 (previous 2025-06-08)
+  After-tax assets: 548,696.14 (change -296.76)
+  LT liabilities: 272,105.90 (change -115.31)
+  Net worth: 276,590.24 (change -181.45)
+  Total profit: 71,589.37 (change -515.76)
+  Weekly interest: 313.79 (change -0.31)
+  Total IRR: 5.1201%
+  Effective rate on LT liabilities: 6.1969%
+
+$ python -m finance run start
+Run 2025-06-22 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-06-22.json
+Saved to run 2025-06-22 (in progress). All 8 checks passed. Backup written.
+cash flow: Cobalt 401(k) contribution -574.97 (IRR month 2025-06)
+
+Alder Securities
+  Alder Brokerage: 38,261.17 (last 38,316.20, change -55.03; cash flows +0.00; unexplained -55.03, -0.14%)
+Birch Funds
+  Birch Roth IRA: 41,959.91 (last 42,953.32, change -993.41; cash flows +0.00; unexplained -993.41, -2.31%)
+Cobalt Retirement
+  Cobalt 401(k): 83,605.20 (last 84,139.36, change -534.16; cash flows -574.97; unexplained -1,109.13, -1.32%)
+Dune Health Bank
+  Dune HSA: 13,023.94 (last 13,546.90, change -522.96; cash flows +0.00; unexplained -522.96, -3.86%)
+Ember Bank
+  Ember Savings: 11,873.28 (last 11,864.15, change +9.13; cash flows +0.00; unexplained +9.13, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 8,675.35 (last 9,031.51, change -356.16; cash flows +0.00; unexplained -356.16, -3.94%)
+Home
+  Home: 375,881.49 (last 375,219.99, change +661.50; cash flows +0.00; unexplained +661.50, +0.18%)
+Home Loan: principal 257,239.43 (last 257,239.43, paid down 0.00); accrued 919.10 (calculated: 257,239.43 x 6.125% / 12 x months since 2025-06-01); value 258,158.53
+Car Loan: principal 14,253.74 (last 14,253.74, paid down 0.00); accrued 11.62 (read); value 14,265.36
+
+$ python -m finance run complete
+Run 2025-06-22 complete. All 8 checks passed. Backup written.
+Run 2025-06-22 (previous 2025-06-15)
+  After-tax assets: 547,190.47 (change -1,505.67)
+  LT liabilities: 272,423.89 (change +317.99)
+  Net worth: 274,766.58 (change -1,823.66)
+  Total profit: 69,663.97 (change -1,925.40)
+  Weekly interest: 313.79 (change +0.00)
+  Total IRR: 4.9888%
+  Effective rate on LT liabilities: 6.1970%
+
+$ python -m finance run start
+Run 2025-06-29 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-06-29.json
+Saved to run 2025-06-29 (in progress). All 8 checks passed. Backup written.
+
+Alder Securities
+  Alder Brokerage: 38,273.71 (last 38,261.17, change +12.54; cash flows +0.00; unexplained +12.54, +0.03%)
+Birch Funds
+  Birch Roth IRA: 42,898.38 (last 41,959.91, change +938.47; cash flows +0.00; unexplained +938.47, +2.24%)
+Cobalt Retirement
+  Cobalt 401(k): 81,861.58 (last 83,605.20, change -1,743.62; cash flows +0.00; unexplained -1,743.62, -2.09%)
+Dune Health Bank
+  Dune HSA: 13,061.09 (last 13,023.94, change +37.15; cash flows +0.00; unexplained +37.15, +0.29%)
+Ember Bank
+  Ember Savings: 11,882.41 (last 11,873.28, change +9.13; cash flows +0.00; unexplained +9.13, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 8,826.15 (last 8,675.35, change +150.80; cash flows +0.00; unexplained +150.80, +1.74%)
+Home
+  Home: 377,023.99 (last 375,881.49, change +1,142.50; cash flows +0.00; unexplained +1,142.50, +0.30%)
+Home Loan: principal 257,239.43 (last 257,239.43, paid down 0.00); accrued 1,225.46 (calculated: 257,239.43 x 6.125% / 12 x months since 2025-06-01); value 258,464.89
+Car Loan: principal 14,253.74 (last 14,253.74, paid down 0.00); accrued 23.24 (read); value 14,276.98
+
+$ python -m finance run complete
+Run 2025-06-29 complete. All 8 checks passed. Backup written.
+Run 2025-06-29 (previous 2025-06-22)
+  After-tax assets: 548,198.19 (change +1,007.72)
+  LT liabilities: 272,741.87 (change +317.98)
+  Net worth: 275,456.32 (change +689.74)
+  Total profit: 70,671.69 (change +1,007.72)
+  Weekly interest: 313.79 (change +0.00)
+  Total IRR: 5.0576%
+  Effective rate on LT liabilities: 6.1970%
+
+$ python -m finance run start
+Run 2025-07-06 started (in progress). Backup written.
+
+$ python -m finance run save sample/weeks/2025-07-06.json
+Saved to run 2025-07-06 (in progress). All 8 checks passed. Backup written.
+cash flow: Alder Brokerage contribution -500.00 (IRR month 2025-07)
+cash flow: Cobalt 401(k) contribution -568.22 (IRR month 2025-07)
+
+Alder Securities
+  Alder Brokerage: 39,615.27 (last 38,273.71, change +1,341.56; cash flows -500.00; unexplained +841.56, +2.20%)
+Birch Funds
+  Birch Roth IRA: 43,518.65 (last 42,898.38, change +620.27; cash flows +0.00; unexplained +620.27, +1.45%)
+Cobalt Retirement
+  Cobalt 401(k): 82,568.20 (last 81,861.58, change +706.62; cash flows -568.22; unexplained +138.40, +0.17%)
+Dune Health Bank
+  Dune HSA: 12,691.58 (last 13,061.09, change -369.51; cash flows +0.00; unexplained -369.51, -2.83%)
+Ember Bank
+  Ember Savings: 11,891.55 (last 11,882.41, change +9.14; cash flows +0.00; unexplained +9.14, +0.08%)
+Fjord Exchange
+  Fjord Crypto: 7,787.15 (last 8,826.15, change -1,039.00; cash flows +0.00; unexplained -1,039.00, -11.77%)  FLAG: over $1,000 and 5% (market): check for a missing cash flow
+Home
+  Home: 375,573.95 (last 377,023.99, change -1,450.04; cash flows +0.00; unexplained -1,450.04, -0.38%)
+Home Loan: principal 256,920.99 (last 257,239.43, paid down 318.44); accrued 211.51 (calculated: 256,920.99 x 6.125% / 12 x months since 2025-07-01); value 257,132.50
+Car Loan: principal 14,253.74 (last 14,253.74, paid down 0.00); accrued 34.85 (read); value 14,288.59
+
+$ python -m finance run complete
+Run 2025-07-06 complete. All 8 checks passed. Backup written.
+Run 2025-07-06 (previous 2025-06-29)
+  After-tax assets: 547,926.21 (change -271.98)
+  LT liabilities: 271,421.09 (change -1,320.78)
+  Net worth: 276,505.12 (change +1,048.80)
+  Total profit: 69,484.91 (change -1,186.78)
+  Weekly interest: 313.41 (change -0.38)
+  Total IRR: 4.8299%
+  Effective rate on LT liabilities: 6.1964%
+
+$ python -m finance report
+Report written to out/reports/report.md

@@ -1,0 +1,39 @@
+{
+ "as_of": "2025-04-20",
+ "accounts": {
+  "Alder Brokerage": 36903.08,
+  "Birch Roth IRA": 43917.77,
+  "Cobalt 401(k)": 83413.47,
+  "Dune HSA": 11921.55,
+  "Ember Savings": 11291.77,
+  "Fjord Crypto": 8328.94,
+  "Home": 376719.52
+ },
+ "holdings": {
+  "Alder Brokerage": {
+   "TOTALMKT": {
+    "shares": 50.5537,
+    "amount": 22768.5
+   },
+   "INTLIDX": {
+    "shares": 97.8706,
+    "amount": 7361.16
+   },
+   "BONDIDX": {
+    "shares": 35.2377,
+    "amount": 4481.66
+   },
+   "CASH": 2291.76
+  }
+ },
+ "liabilities": {
+  "Home Loan": {
+   "principal": 258070.45,
+   "next_due": "2025-05-01"
+  },
+  "Car Loan": {
+   "principal": 15015.65,
+   "accrued": 8.74
+  }
+ }
+}

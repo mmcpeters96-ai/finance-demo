@@ -1,0 +1,19 @@
+# Everything the system writes (database, backups, reports) goes to out/
+out/
+*.db
+*.db-journal
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
